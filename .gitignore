@@ -1,0 +1,18 @@
+# Java compiled output
+*.class
+
+# Private cryptographic keys and generated encrypted/decrypted data
+private.key
+public.key
+*.henc
+decrypted_*
+
+# Local account data
+secureportal_users.txt
+
+# IDE and operating-system files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
